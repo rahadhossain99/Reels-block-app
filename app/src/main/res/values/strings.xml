@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ফোকাস শিল্ড</string>
+    <string name="accessibility_service_label">ফোকাস শিল্ড — রিলস ও শর্টস ব্লকার</string>
+    <string name="accessibility_service_description">YouTube Shorts, Instagram Reels, Facebook Reels এবং TikTok-এর শর্ট ভিডিও সেকশন স্বয়ংক্রিয়ভাবে শনাক্ত করে ব্লক করে যাতে অপ্রয়োজনীয় স্ক্রলিং বন্ধ থাকে। কোনো ব্যক্তিগত তথ্য সংগ্রহ করা হয় না।</string>
+</resources>
