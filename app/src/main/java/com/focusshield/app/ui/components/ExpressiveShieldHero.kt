@@ -17,8 +17,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.PauseCircle
 import androidx.compose.material.icons.rounded.Shield
-import androidx.compose.material.icons.rounded.ShieldMoon
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -162,7 +162,7 @@ fun ExpressiveShieldHero(
                 contentAlignment = Alignment.Center
             ) {
                 Icon(
-                    imageVector = if (isProtected) Icons.Rounded.Shield else Icons.Rounded.ShieldMoon,
+                    imageVector = if (isProtected) Icons.Rounded.Shield else Icons.Rounded.PauseCircle,
                     contentDescription = "সুরক্ষা টগল",
                     tint = if (isProtected && isServiceActive) {
                         MaterialTheme.colorScheme.onPrimary

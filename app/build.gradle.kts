@@ -13,7 +13,7 @@ android {
         minSdk = 26
         targetSdk = 35
         versionCode = 1
-        versionName = "1.0.0"
+        versionName = "1.0.1"
 
         vectorDrawables {
             useSupportLibrary = true
@@ -59,13 +59,11 @@ dependencies {
     implementation("androidx.compose.ui:ui-tooling-preview")
     implementation("androidx.compose.animation:animation")
     implementation("androidx.compose.material:material-icons-extended")
+    implementation("androidx.compose.material3:material3")
 
-    // M3 Expressive (Material Compose 1.4.0 alpha/beta expressive expansion)
-    implementation("androidx.compose.material3:material3:1.4.0-alpha14")
-
-    // DataStore Preferences for fast reactive shield settings
+    // DataStore Preferences for reactive shield settings
     implementation("androidx.datastore:datastore-preferences:1.1.3")
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.1")
 
     debugImplementation("androidx.compose.ui:ui-tooling")
 }

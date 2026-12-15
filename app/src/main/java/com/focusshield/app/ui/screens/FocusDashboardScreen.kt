@@ -17,9 +17,6 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.AccessTime
-import androidx.compose.material.icons.rounded.AutoAwesome
-import androidx.compose.material.icons.rounded.Block
-import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.MusicNote
 import androidx.compose.material.icons.rounded.PlayCircle
 import androidx.compose.material.icons.rounded.Public
@@ -40,6 +37,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -88,7 +86,6 @@ fun FocusDashboardScreen(
             contentPadding = PaddingValues(horizontal = 18.dp, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            // Accessibility Permission Action Card
             item {
                 AnimatedVisibility(visible = !isServiceActive) {
                     Surface(
@@ -135,7 +132,6 @@ fun FocusDashboardScreen(
                 }
             }
 
-            // Hero Expressive Shield
             item {
                 ExpressiveShieldHero(
                     isProtected = settings.masterEnabled,
@@ -144,7 +140,6 @@ fun FocusDashboardScreen(
                 )
             }
 
-            // 3 Tonal KPI Tiles
             item {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -172,7 +167,6 @@ fun FocusDashboardScreen(
                 }
             }
 
-            // Connected Expressive List Group for Target Platforms
             item {
                 Text(
                     text = "প্ল্যাটফর্ম সুরক্ষা",
@@ -200,7 +194,6 @@ fun FocusDashboardScreen(
                 }
             }
 
-            // Focus Schedule Card
             item {
                 Surface(
                     shape = RoundedCornerShape(24.dp),
@@ -262,8 +255,8 @@ fun FocusDashboardScreen(
 private fun KpiTonalTile(
     value: String,
     label: String,
-    container: androidx.compose.ui.graphics.Color,
-    contentColor: androidx.compose.ui.graphics.Color = MaterialTheme.colorScheme.onSurface,
+    container: Color,
+    contentColor: Color = MaterialTheme.colorScheme.onSurface,
     modifier: Modifier = Modifier
 ) {
     Surface(
